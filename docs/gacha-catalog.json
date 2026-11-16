@@ -1,6 +1,6 @@
 {
-  "version": 12,
-  "updatedAt": "2026-11-09",
+  "version": 13,
+  "updatedAt": "2026-11-16",
   "series": [
     {
       "id": "pokemon",
@@ -49147,7 +49147,48 @@
           "charColor": "#22c55e"
         }
       ]
+    },
+    {
+      "id": "bd-e66592b8",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "ふわふわ大根おろしのねこちゃあぁぁん めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.11",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_2.jpg",
+      "items": [
+        {
+          "id": "bd-e66592b8-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-e66592b8-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-e66592b8-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-e66592b8-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
     }
   ],
-  "lastChecked": "2026-11-09"
+  "lastChecked": "2026-11-16"
 }
