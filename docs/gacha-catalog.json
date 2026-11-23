@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "updatedAt": "2026-11-16",
+  "version": 14,
+  "updatedAt": "2026-11-23",
   "series": [
     {
       "id": "pokemon",
@@ -49188,7 +49188,48 @@
           "charColor": "#22c55e"
         }
       ]
+    },
+    {
+      "id": "bd-c17d46b1",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "Sassy めじるしアクセサリー2",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.11",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258542_1.jpg",
+      "items": [
+        {
+          "id": "bd-c17d46b1-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-c17d46b1-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-c17d46b1-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-c17d46b1-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
     }
   ],
-  "lastChecked": "2026-11-16"
+  "lastChecked": "2026-11-23"
 }
