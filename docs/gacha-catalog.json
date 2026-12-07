@@ -1,6 +1,6 @@
 {
-  "version": 15,
-  "updatedAt": "2026-11-30",
+  "version": 16,
+  "updatedAt": "2026-12-07",
   "series": [
     {
       "id": "pokemon",
@@ -516,6 +516,11 @@
       "id": "cbeeb6b7",
       "name": "手塚治虫",
       "accentColor": "#6366f1"
+    },
+    {
+      "id": "mario",
+      "name": "スーパーマリオ",
+      "accentColor": "#ef4444"
     }
   ],
   "gachas": [
@@ -49311,7 +49316,5542 @@
           "charColor": "#22c55e"
         }
       ]
+    },
+    {
+      "id": "bd-c4955752",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "Capsuleトルソー 魔法騎士レイアース",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262032_1.jpg",
+      "items": [
+        {
+          "id": "bd-c4955752-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-c4955752-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-c4955752-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-c4955752-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-ce51db09",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "豆ガシャ本 「ジャンプSQ.コミックスコレクション」",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262551_2.jpg",
+      "items": [
+        {
+          "id": "bd-ce51db09-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-ce51db09-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-ce51db09-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-ce51db09-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-6e5b5de3",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "お文具といっしょ めじるしアクセサリー～いろんなお文具さんなのです～",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262086_1.jpg",
+      "items": [
+        {
+          "id": "bd-6e5b5de3-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-6e5b5de3-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-6e5b5de3-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-6e5b5de3-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-546d3c71",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "はらぺこあおむし カラともマスコット",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262115_1.jpg",
+      "items": [
+        {
+          "id": "bd-546d3c71-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-546d3c71-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-546d3c71-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-546d3c71-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-ba7e01d4",
+      "seriesId": "pokemon",
+      "seriesName": "ポケモン",
+      "title": "ポケットモンスター バトルコレクションライト2",
+      "maker": "バンダイ",
+      "price": 800,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262132_1.jpg",
+      "items": [
+        {
+          "id": "bd-ba7e01d4-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-ba7e01d4-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-ba7e01d4-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-ba7e01d4-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-6d80e827",
+      "seriesId": "disney",
+      "seriesName": "ディズニー",
+      "title": "ディズニープリンセス コンパクトミラー",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262102_1.jpg",
+      "items": [
+        {
+          "id": "bd-6d80e827-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-6d80e827-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-6d80e827-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-6d80e827-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-6b87baea",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "DAISUKE KONDO めじるしアクセサリー2",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262107_1.jpg",
+      "items": [
+        {
+          "id": "bd-6b87baea-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-6b87baea-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-6b87baea-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-6b87baea-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-e694082c",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "モンスターハンター 捕獲し隊5",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262126_1.jpg",
+      "items": [
+        {
+          "id": "bd-e694082c-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-e694082c-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-e694082c-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-e694082c-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-83f66980",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "ミズノ 野球グローブコレクション 第2弾",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262104_1.jpg",
+      "items": [
+        {
+          "id": "bd-83f66980-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-83f66980-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-83f66980-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-83f66980-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-08401f8c",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "カプキャラ パンどろぼう2",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262128_1.jpg",
+      "items": [
+        {
+          "id": "bd-08401f8c-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-08401f8c-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-08401f8c-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-08401f8c-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-c9fe5aed",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "TINY HEADED KINGDOM ファッションカラビナマスコット",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262112_1.jpg",
+      "items": [
+        {
+          "id": "bd-c9fe5aed-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-c9fe5aed-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-c9fe5aed-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-c9fe5aed-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-2966bae6",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "どこでもいっしょ ドットフィギュアチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262125_1.jpg",
+      "items": [
+        {
+          "id": "bd-2966bae6-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-2966bae6-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-2966bae6-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-2966bae6-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-cbd693f2",
+      "seriesId": "shinchan",
+      "seriesName": "クレヨンしんちゃん",
+      "title": "クレヨンしんちゃん くるくるおかおマスコット",
+      "maker": "バンダイ",
+      "price": 600,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262129_1.jpg",
+      "items": [
+        {
+          "id": "bd-cbd693f2-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-cbd693f2-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-cbd693f2-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-cbd693f2-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-7ea28feb",
+      "seriesId": "tamagotchi",
+      "seriesName": "たまごっち",
+      "title": "たまごっち プッシュチャームコレクション",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262031_1.jpg",
+      "items": [
+        {
+          "id": "bd-7ea28feb-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-7ea28feb-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-7ea28feb-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-7ea28feb-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-1d5b9b59",
+      "seriesId": "pokemon",
+      "seriesName": "ポケモン",
+      "title": "ポケットモンスター しっぽみてみて！フィギュア4",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262084_1.jpg",
+      "items": [
+        {
+          "id": "bd-1d5b9b59-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-1d5b9b59-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-1d5b9b59-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-1d5b9b59-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-b071bb3b",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "『ペルソナ』シリーズ めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262022_1.jpg",
+      "items": [
+        {
+          "id": "bd-b071bb3b-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-b071bb3b-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-b071bb3b-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-b071bb3b-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-7a07a135",
+      "seriesId": "shinchan",
+      "seriesName": "クレヨンしんちゃん",
+      "title": "クレヨンしんちゃん おもちゃスイング",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262098_1.jpg",
+      "items": [
+        {
+          "id": "bd-7a07a135-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-7a07a135-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-7a07a135-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-7a07a135-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-013c78df",
+      "seriesId": "tamagotchi",
+      "seriesName": "たまごっち",
+      "title": "たまごっち シャカシャカテトラチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262030_1.jpg",
+      "items": [
+        {
+          "id": "bd-013c78df-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-013c78df-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-013c78df-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-013c78df-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-ed79175a",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "Lil ala mode ふわふわめじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262096_1.jpg",
+      "items": [
+        {
+          "id": "bd-ed79175a-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-ed79175a-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-ed79175a-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-ed79175a-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-677995d8",
+      "seriesId": "pokemon",
+      "seriesName": "ポケモン",
+      "title": "ポケットモンスター 組立可動！メガライチュウX・メガライチュウY",
+      "maker": "バンダイ",
+      "price": 800,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262130_2.jpg",
+      "items": [
+        {
+          "id": "bd-677995d8-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-677995d8-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-677995d8-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-677995d8-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-36194cfc",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "【CAP'in GALLERY】UAMOU FIGURE COLLECTION",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262095_1.jpg",
+      "items": [
+        {
+          "id": "bd-36194cfc-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-36194cfc-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-36194cfc-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-36194cfc-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-ce0b9115",
+      "seriesId": "disney",
+      "seriesName": "ディズニー",
+      "title": "“ディズニーキャラクター” ふんわりすやすやスイング",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262094_1.jpg",
+      "items": [
+        {
+          "id": "bd-ce0b9115-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-ce0b9115-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-ce0b9115-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-ce0b9115-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-6782c89f",
+      "seriesId": "disney",
+      "seriesName": "ディズニー",
+      "title": "“ディズニーキャラクター” ボンボンドロップミニチュアチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262118_1.jpg",
+      "items": [
+        {
+          "id": "bd-6782c89f-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-6782c89f-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-6782c89f-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-6782c89f-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-fd4a9c25",
+      "seriesId": "disney",
+      "seriesName": "ディズニー",
+      "title": "“ディズニーキャラクター” ふわふわフロッキードール2",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262093_1.jpg",
+      "items": [
+        {
+          "id": "bd-fd4a9c25-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-fd4a9c25-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-fd4a9c25-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-fd4a9c25-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-198ccbbe",
+      "seriesId": "sanrio",
+      "seriesName": "サンリオ",
+      "title": "サンリオキャラクターズ ふわふわループチャーム ～ラビット～",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262092_1.jpg",
+      "items": [
+        {
+          "id": "bd-198ccbbe-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-198ccbbe-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-198ccbbe-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-198ccbbe-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-28dff9ac",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "アニメ『薬屋のひとりごと』 めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262090_1.jpg",
+      "items": [
+        {
+          "id": "bd-28dff9ac-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-28dff9ac-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-28dff9ac-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-28dff9ac-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-c23899b3",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "POWER KNUCKLE byTOUMA × GODZILLA",
+      "maker": "バンダイ",
+      "price": 1000,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262153_1.jpg",
+      "items": [
+        {
+          "id": "bd-c23899b3-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-c23899b3-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-c23899b3-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-c23899b3-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-7583d146",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "PICO PARK つまんでつなげてますこっと",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262088_1.jpg",
+      "items": [
+        {
+          "id": "bd-7583d146-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-7583d146-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-7583d146-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-7583d146-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-ce4be8a4",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "アイドリッシュセブン ふわふわぬいバッジvol.2",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262355_1.jpg",
+      "items": [
+        {
+          "id": "bd-ce4be8a4-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-ce4be8a4-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-ce4be8a4-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-ce4be8a4-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-fc0bad62",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "Wiggle Wiggle カラフルカラビナマスコットミラー",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262081_1.jpg",
+      "items": [
+        {
+          "id": "bd-fc0bad62-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-fc0bad62-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-fc0bad62-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-fc0bad62-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-2e1ff1c5",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "騎士X - Knight X -  めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262127_1.jpg",
+      "items": [
+        {
+          "id": "bd-2e1ff1c5-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-2e1ff1c5-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-2e1ff1c5-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-2e1ff1c5-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-e0e858cf",
+      "seriesId": "disney",
+      "seriesName": "ディズニー",
+      "title": "“ディズニーキャラクター” ラテアートミニチュアスイング",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262080_1.jpg",
+      "items": [
+        {
+          "id": "bd-e0e858cf-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-e0e858cf-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-e0e858cf-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-e0e858cf-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-7c665873",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "TVアニメ「黄泉のツガイ」 カプセルフィギュアコレクション2",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262123_1.jpg",
+      "items": [
+        {
+          "id": "bd-7c665873-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-7c665873-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-7c665873-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-7c665873-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-4be2bdea",
+      "seriesId": "conan",
+      "seriesName": "名探偵コナン",
+      "title": "名探偵コナン めじるしアクセサリー4",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262028_1.jpg",
+      "items": [
+        {
+          "id": "bd-4be2bdea-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-4be2bdea-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-4be2bdea-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-4be2bdea-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-80aea679",
+      "seriesId": "sanrio",
+      "seriesName": "サンリオ",
+      "title": "サンリオキャラクターズ えもかわカラフルマルチチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262070_1.jpg",
+      "items": [
+        {
+          "id": "bd-80aea679-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-80aea679-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-80aea679-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-80aea679-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-c1c23096",
+      "seriesId": "snoopy",
+      "seriesName": "スヌーピー",
+      "title": "PEANUTS ミニチュアパッケージチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262068_1.jpg",
+      "items": [
+        {
+          "id": "bd-c1c23096-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-c1c23096-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-c1c23096-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-c1c23096-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-b0694ee0",
+      "seriesId": "shinchan",
+      "seriesName": "クレヨンしんちゃん",
+      "title": "クレヨンしんちゃん つまんでつなげてますこっと『映画クレヨンしんちゃん ヘンダーランドの大冒険』",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262067_1.jpg",
+      "items": [
+        {
+          "id": "bd-b0694ee0-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-b0694ee0-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-b0694ee0-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-b0694ee0-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-716dd0b1",
+      "seriesId": "tamagotchi",
+      "seriesName": "たまごっち",
+      "title": "たまごっち シャカシャカチャームコレクション ～アナザーカラーver.～",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262065_1.jpg",
+      "items": [
+        {
+          "id": "bd-716dd0b1-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-716dd0b1-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-716dd0b1-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-716dd0b1-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-8b371923",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "なめこ栽培キット つまんでつなげてマスコット2",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262063_1.jpg",
+      "items": [
+        {
+          "id": "bd-8b371923-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-8b371923-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-8b371923-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-8b371923-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-b0e5c1ad",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "【CAP'in GALLERY】せりのりか Figure Collection",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262027_1.jpg",
+      "items": [
+        {
+          "id": "bd-b0e5c1ad-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-b0e5c1ad-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-b0e5c1ad-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-b0e5c1ad-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-c5434ac1",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "ジョジョの奇妙な冒険 JOJO球 カプセルヒーローズ05",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262062_1.jpg",
+      "items": [
+        {
+          "id": "bd-c5434ac1-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-c5434ac1-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-c5434ac1-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-c5434ac1-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-59c4ddba",
+      "seriesId": "gundam",
+      "seriesName": "ガンダム",
+      "title": "機動戦士ガンダム ROBOT魂 Miniature Collection 2",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262026_1.jpg",
+      "items": [
+        {
+          "id": "bd-59c4ddba-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-59c4ddba-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-59c4ddba-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-59c4ddba-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-3d60d5c2",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "【フラットガシャポン】パワーパフ ガールズ おなまえチャームこれくしょん",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262138_1.jpg",
+      "items": [
+        {
+          "id": "bd-3d60d5c2-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-3d60d5c2-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-3d60d5c2-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-3d60d5c2-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-f4a6753a",
+      "seriesId": "nyanko",
+      "seriesName": "にゃんこ大戦争",
+      "title": "にゃんこ大戦争 スイングコレクション08",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262058_1.jpg",
+      "items": [
+        {
+          "id": "bd-f4a6753a-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-f4a6753a-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-f4a6753a-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-f4a6753a-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-f1ef29cf",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "Winnie the Pooh Classical Mode",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262055_1.jpg",
+      "items": [
+        {
+          "id": "bd-f1ef29cf-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-f1ef29cf-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-f1ef29cf-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-f1ef29cf-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-bbca20c0",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "ノンタン カラフルマルチチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262054_1.jpg",
+      "items": [
+        {
+          "id": "bd-bbca20c0-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-bbca20c0-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-bbca20c0-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-bbca20c0-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-cca06fcc",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "ミニモちゃん 巾着コレクション",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_1.jpg",
+      "items": [
+        {
+          "id": "bd-cca06fcc-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-cca06fcc-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-cca06fcc-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-cca06fcc-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-453217ac",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "ナルミヤキャラクターズ カラフルマルチチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262053_1.jpg",
+      "items": [
+        {
+          "id": "bd-453217ac-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-453217ac-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-453217ac-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-453217ac-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-81cd3430",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "エンジェルブルー クリスタルめじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262052_1.jpg",
+      "items": [
+        {
+          "id": "bd-81cd3430-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-81cd3430-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-81cd3430-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-81cd3430-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-07fbbff9",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "コードギアス 反逆のルルーシュ めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262049_1.jpg",
+      "items": [
+        {
+          "id": "bd-07fbbff9-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-07fbbff9-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-07fbbff9-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-07fbbff9-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-eccdbdd8",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "忍たま乱太郎 めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262047_1.jpg",
+      "items": [
+        {
+          "id": "bd-eccdbdd8-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-eccdbdd8-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-eccdbdd8-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-eccdbdd8-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-354aef29",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "いきもの大図鑑 くわがた13",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262018_1.jpg",
+      "items": [
+        {
+          "id": "bd-354aef29-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-354aef29-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-354aef29-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-354aef29-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-740403f4",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "HG PROJECT R.E.D.",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262017_1.jpg",
+      "items": [
+        {
+          "id": "bd-740403f4-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-740403f4-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-740403f4-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-740403f4-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-1cd06ef6",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "ハリー・ポッター ダイキャストダブルチャームコレクション２",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262016_1.jpg",
+      "items": [
+        {
+          "id": "bd-1cd06ef6-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-1cd06ef6-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-1cd06ef6-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-1cd06ef6-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-6210705e",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "BANANA FISH めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262015_1.jpg",
+      "items": [
+        {
+          "id": "bd-6210705e-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-6210705e-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-6210705e-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-6210705e-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-eaf0f530",
+      "seriesId": "animalcrossing",
+      "seriesName": "どうぶつの森",
+      "title": "【フラットガシャポン】どうぶつの森 クリアラバーコースター2",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262137_1.jpg",
+      "items": [
+        {
+          "id": "bd-eaf0f530-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-eaf0f530-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-eaf0f530-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-eaf0f530-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-048b9488",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "銀魂 ねむらせ隊2",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262013_1.jpg",
+      "items": [
+        {
+          "id": "bd-048b9488-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-048b9488-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-048b9488-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-048b9488-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-e2da837d",
+      "seriesId": "kamenrider",
+      "seriesName": "仮面ライダー",
+      "title": "まちぼうけ 仮面ライダーの場合 その5",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262025_1.jpg",
+      "items": [
+        {
+          "id": "bd-e2da837d-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-e2da837d-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-e2da837d-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-e2da837d-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-bab48eb8",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "仮面にゃいだー その5",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262046_1.jpg",
+      "items": [
+        {
+          "id": "bd-bab48eb8-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-bab48eb8-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-bab48eb8-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-bab48eb8-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-a1427286",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "ズートピア ミニチュアパッケージチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262042_1.jpg",
+      "items": [
+        {
+          "id": "bd-a1427286-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-a1427286-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-a1427286-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-a1427286-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-e1f02cce",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "【フラットガシャポン】miffy クリアラバーコースター4",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262136_1.jpg",
+      "items": [
+        {
+          "id": "bd-e1f02cce-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-e1f02cce-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-e1f02cce-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-e1f02cce-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-ea6d4202",
+      "seriesId": "onepiece",
+      "seriesName": "ワンピース",
+      "title": "『From TV animation ONE PIECE ワンピの実ミクロ』 ブリスターチャーム メタリックver.",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262037_1.jpg",
+      "items": [
+        {
+          "id": "bd-ea6d4202-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-ea6d4202-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-ea6d4202-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-ea6d4202-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-2bea99f5",
+      "seriesId": "ultraman",
+      "seriesName": "ウルトラマン",
+      "title": "まちぼうけ ウルトラマンの場合3",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262012_1.jpg",
+      "items": [
+        {
+          "id": "bd-2bea99f5-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-2bea99f5-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-2bea99f5-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-2bea99f5-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-af8e546b",
+      "seriesId": "shinchan",
+      "seriesName": "クレヨンしんちゃん",
+      "title": "ちびまる子ちゃん＆クレヨンしんちゃん めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262010_1.jpg",
+      "items": [
+        {
+          "id": "bd-af8e546b-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-af8e546b-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-af8e546b-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-af8e546b-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-70b50a9b",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "MINECRAFT カラフルキーボードチャーム2",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262009_1.jpg",
+      "items": [
+        {
+          "id": "bd-70b50a9b-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-70b50a9b-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-70b50a9b-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-70b50a9b-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-0087b44c",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "アイカツ！ めじるしアクセサリー～Cute Collection～",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262008_2.jpg",
+      "items": [
+        {
+          "id": "bd-0087b44c-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-0087b44c-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-0087b44c-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-0087b44c-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-a331531d",
+      "seriesId": "mario",
+      "seriesName": "スーパーマリオ",
+      "title": "スーパーマリオ めじるしアクセサリー ～ヨッシーコレクション～",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262004_1.jpg",
+      "items": [
+        {
+          "id": "bd-a331531d-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-a331531d-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-a331531d-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-a331531d-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-5d45ba28",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "豆ガシャ本 「ジョジョの奇妙な冒険」第１部～第９部",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262003_1.jpg",
+      "items": [
+        {
+          "id": "bd-5d45ba28-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-5d45ba28-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-5d45ba28-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-5d45ba28-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-9625fa91",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "シクフォニ つまんでつなげてますこっと",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_2.jpg",
+      "items": [
+        {
+          "id": "bd-9625fa91-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-9625fa91-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-9625fa91-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-9625fa91-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-93972d6a",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "【CAP'in GALLERY】VIRUSWEETS figure collection ～Fruit Parlor～",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262043_1.jpg",
+      "items": [
+        {
+          "id": "bd-93972d6a-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-93972d6a-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-93972d6a-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-93972d6a-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-4bd5e5d6",
+      "seriesId": "gundam",
+      "seriesName": "ガンダム",
+      "title": "【箱売】機動戦士ガンダム MOBILE SUIT ENSEMBLE 16",
+      "maker": "バンダイ",
+      "price": 550,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000153918_1.jpg",
+      "items": [
+        {
+          "id": "bd-4bd5e5d6-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-4bd5e5d6-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-4bd5e5d6-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-4bd5e5d6-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-2b443183",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "コジコジ ふわふわめじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262085_1.jpg",
+      "items": [
+        {
+          "id": "bd-2b443183-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-2b443183-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-2b443183-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-2b443183-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-31863db7",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "LITTLE NIGHTMARES ミニチュアパッケージコレクション",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262106_1.jpg",
+      "items": [
+        {
+          "id": "bd-31863db7-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-31863db7-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-31863db7-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-31863db7-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-cc91503b",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "ケロロ軍曹☆ ちびケロぷにぷにし隊",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262105_1.jpg",
+      "items": [
+        {
+          "id": "bd-cc91503b-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-cc91503b-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-cc91503b-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-cc91503b-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-d4ebe1bd",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "スポンジ・ボブ ライトマスコット",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262111_1.jpg",
+      "items": [
+        {
+          "id": "bd-d4ebe1bd-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-d4ebe1bd-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-d4ebe1bd-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-d4ebe1bd-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-193a08ce",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "HG HUNTER×HUNTER Vol.2",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262152_1.jpg",
+      "items": [
+        {
+          "id": "bd-193a08ce-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-193a08ce-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-193a08ce-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-193a08ce-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-28821ea1",
+      "seriesId": "gundam",
+      "seriesName": "ガンダム",
+      "title": "まちぼうけ ガンダムの場合5",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262109_1.jpg",
+      "items": [
+        {
+          "id": "bd-28821ea1-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-28821ea1-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-28821ea1-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-28821ea1-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-142b7e5a",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "NANA めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262100_1.jpg",
+      "items": [
+        {
+          "id": "bd-142b7e5a-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-142b7e5a-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-142b7e5a-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-142b7e5a-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-7771fd20",
+      "seriesId": "sanrio",
+      "seriesName": "サンリオ",
+      "title": "カードキャプターさくら×サンリオキャラクターズ コラボチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262099_1.jpg",
+      "items": [
+        {
+          "id": "bd-7771fd20-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-7771fd20-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-7771fd20-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-7771fd20-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-8c6aa8f6",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "うっかりペネロペ めじるしアクセサリー2",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262119_1.jpg",
+      "items": [
+        {
+          "id": "bd-8c6aa8f6-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-8c6aa8f6-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-8c6aa8f6-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-8c6aa8f6-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-032f74fd",
+      "seriesId": "bluelock",
+      "seriesName": "ブルーロック",
+      "title": "ブルーロック まちぼうけ2",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262097_1.jpg",
+      "items": [
+        {
+          "id": "bd-032f74fd-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-032f74fd-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-032f74fd-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-032f74fd-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-299ed54e",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "TVアニメ「らんま1/2」 ぎゅーこっと",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262083_1.jpg",
+      "items": [
+        {
+          "id": "bd-299ed54e-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-299ed54e-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-299ed54e-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-299ed54e-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-de6b2fd7",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "こぐまいたんカフェ ミニチュアチャームコレクション3",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262082_1.jpg",
+      "items": [
+        {
+          "id": "bd-de6b2fd7-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-de6b2fd7-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-de6b2fd7-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-de6b2fd7-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-d0d03d8a",
+      "seriesId": "sanrio",
+      "seriesName": "サンリオ",
+      "title": "サンリオキャラクターズ ドリーミィドーナツチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262091_1.jpg",
+      "items": [
+        {
+          "id": "bd-d0d03d8a-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-d0d03d8a-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-d0d03d8a-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-d0d03d8a-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-d20b2a17",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "UNDERTALE つまんでつなげてマスコット2",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262117_1.jpg",
+      "items": [
+        {
+          "id": "bd-d20b2a17-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-d20b2a17-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-d20b2a17-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-d20b2a17-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-7100eac2",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "めじるしアクセサリー miffy Winter",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262089_1.jpg",
+      "items": [
+        {
+          "id": "bd-7100eac2-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-7100eac2-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-7100eac2-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-7100eac2-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-7fd0b311",
+      "seriesId": "dragonball",
+      "seriesName": "ドラゴンボール",
+      "title": "ドラゴンボール つまんでつなげてますこっと",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262116_1.jpg",
+      "items": [
+        {
+          "id": "bd-7fd0b311-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-7fd0b311-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-7fd0b311-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-7fd0b311-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-4895f4cc",
+      "seriesId": "shinchan",
+      "seriesName": "クレヨンしんちゃん",
+      "title": "クレヨンしんちゃん キーチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262079_1.jpg",
+      "items": [
+        {
+          "id": "bd-4895f4cc-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-4895f4cc-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-4895f4cc-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-4895f4cc-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-18b07fbc",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "DEATH NOTE もぐもぐ隊",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262078_1.jpg",
+      "items": [
+        {
+          "id": "bd-18b07fbc-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-18b07fbc-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-18b07fbc-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-18b07fbc-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-6dcb29d4",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "ラブライブ！シリーズ15周年記念企画 ラブライブレード！ミニチュアコレクション",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262148_1.jpg",
+      "items": [
+        {
+          "id": "bd-6dcb29d4-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-6dcb29d4-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-6dcb29d4-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-6dcb29d4-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-a80195c1",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "魔法使いの夜 めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262029_1.jpg",
+      "items": [
+        {
+          "id": "bd-a80195c1-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-a80195c1-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-a80195c1-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-a80195c1-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-1632639b",
+      "seriesId": "gundam",
+      "seriesName": "ガンダム",
+      "title": "機動戦士ガンダム カラフルマルチチャーム～ハロ～",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262076_1.jpg",
+      "items": [
+        {
+          "id": "bd-1632639b-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-1632639b-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-1632639b-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-1632639b-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-23fd1adc",
+      "seriesId": "heroaca",
+      "seriesName": "僕のヒーローアカデミア",
+      "title": "僕のヒーローアカデミア ぎゅーこっと",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262020_1.jpg",
+      "items": [
+        {
+          "id": "bd-23fd1adc-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-23fd1adc-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-23fd1adc-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-23fd1adc-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-744bf9fb",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "TOM and JERRY おふとんかぶりっこ",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262075_1.jpg",
+      "items": [
+        {
+          "id": "bd-744bf9fb-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-744bf9fb-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-744bf9fb-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-744bf9fb-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-994e18b8",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "スタジオUG にしむらゆうじ めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262114_1.jpg",
+      "items": [
+        {
+          "id": "bd-994e18b8-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-994e18b8-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-994e18b8-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-994e18b8-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-5e3afbfe",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "まちぼうけ キャンプの場合",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262073_1.jpg",
+      "items": [
+        {
+          "id": "bd-5e3afbfe-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-5e3afbfe-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-5e3afbfe-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-5e3afbfe-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-560455ea",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "30周年 NHKいないいないばあっ！カラフルカラビナマスコット",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262069_1.jpg",
+      "items": [
+        {
+          "id": "bd-560455ea-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-560455ea-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-560455ea-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-560455ea-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-2f4c87e5",
+      "seriesId": "mofusand",
+      "seriesName": "mofusand",
+      "title": "mofusand ぬいぐるみクリップ2",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262147_1.jpg",
+      "items": [
+        {
+          "id": "bd-2f4c87e5-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-2f4c87e5-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-2f4c87e5-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-2f4c87e5-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-f13e22cb",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "暗殺教室 殺せんせー 色んなおかおライトコレクション",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_1.jpg",
+      "items": [
+        {
+          "id": "bd-f13e22cb-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-f13e22cb-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-f13e22cb-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-f13e22cb-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-11e25539",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "パワーパフ ガールズ マスコットキャップチャーム2",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262060_1.jpg",
+      "items": [
+        {
+          "id": "bd-11e25539-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-11e25539-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-11e25539-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-11e25539-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-0910458d",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "M-1グランプリ BIGフィギュアコレクション",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262059_1.jpg",
+      "items": [
+        {
+          "id": "bd-0910458d-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-0910458d-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-0910458d-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-0910458d-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-e3855019",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "まちぼうけぬいぐるみ パンの場合",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262056_1.jpg",
+      "items": [
+        {
+          "id": "bd-e3855019-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-e3855019-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-e3855019-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-e3855019-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-6a75c219",
+      "seriesId": "kimetsu",
+      "seriesName": "鬼滅の刃",
+      "title": "鬼滅の刃 まちぼうけ『劇場版「鬼滅の刃」無限城編 第一章 猗窩座再来』02",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262051_1.jpg",
+      "items": [
+        {
+          "id": "bd-6a75c219-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-6a75c219-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-6a75c219-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-6a75c219-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-567abff8",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "けいおん！ めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262120_1.jpg",
+      "items": [
+        {
+          "id": "bd-567abff8-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-567abff8-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-567abff8-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-567abff8-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-193df628",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "STAR WARS コレキャラ！めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262050_1.jpg",
+      "items": [
+        {
+          "id": "bd-193df628-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-193df628-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-193df628-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-193df628-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-0e7c4b99",
+      "seriesId": "jujutsu",
+      "seriesName": "呪術廻戦",
+      "title": "呪術廻戦 ねむらせ隊",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_1.jpg",
+      "items": [
+        {
+          "id": "bd-0e7c4b99-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-0e7c4b99-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-0e7c4b99-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-0e7c4b99-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-b4f92437",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "D.Gray-man Comics Charm Collection01",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262048_1.jpg",
+      "items": [
+        {
+          "id": "bd-b4f92437-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-b4f92437-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-b4f92437-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-b4f92437-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-0987517d",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "シュガーバニーズ フロッキークリップ",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262045_1.jpg",
+      "items": [
+        {
+          "id": "bd-0987517d-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-0987517d-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-0987517d-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-0987517d-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-66ac0db8",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "Esther Bunny（エスターバニー） ジェリーデコバンド",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262014_1.jpg",
+      "items": [
+        {
+          "id": "bd-66ac0db8-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-66ac0db8-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-66ac0db8-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-66ac0db8-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-3e72056f",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "うちの3姉妹 めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262024_1.jpg",
+      "items": [
+        {
+          "id": "bd-3e72056f-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-3e72056f-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-3e72056f-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-3e72056f-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-c1dd349e",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "たかはたまさお 木彫り風 FIGURE COLLECTION３ 冬じたく熊",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262146_1.jpg",
+      "items": [
+        {
+          "id": "bd-c1dd349e-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-c1dd349e-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-c1dd349e-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-c1dd349e-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-8fde82ea",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "ケロロ軍曹☆ ミニチュアパッケージチャーム NEW EDITION",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262040_1.jpg",
+      "items": [
+        {
+          "id": "bd-8fde82ea-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-8fde82ea-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-8fde82ea-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-8fde82ea-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-9a5aa9a2",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "デジタルモンスターカードゲーム アクリルチャームコレクション03",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262039_1.jpg",
+      "items": [
+        {
+          "id": "bd-9a5aa9a2-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-9a5aa9a2-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-9a5aa9a2-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-9a5aa9a2-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-9bae3f02",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "デジモン ドットフィギュアチャーム２",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262038_1.jpg",
+      "items": [
+        {
+          "id": "bd-9bae3f02-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-9bae3f02-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-9bae3f02-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-9bae3f02-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-eb40ee4b",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "NBA ボールミニチュアチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262033_1.jpg",
+      "items": [
+        {
+          "id": "bd-eb40ee4b-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-eb40ee4b-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-eb40ee4b-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-eb40ee4b-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-3c03c734",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "豆ガシャ本 「キングダム」",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262036_1.jpg",
+      "items": [
+        {
+          "id": "bd-3c03c734-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-3c03c734-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-3c03c734-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-3c03c734-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-0332b44b",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "＃ハッシュタグつける 刃牙",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262035_1.jpg",
+      "items": [
+        {
+          "id": "bd-0332b44b-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-0332b44b-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-0332b44b-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-0332b44b-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-9f82f307",
+      "seriesId": "kirby",
+      "seriesName": "星のカービィ",
+      "title": "星のカービィ めじるしアクセサリー3 フロッキーver.",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262034_1.jpg",
+      "items": [
+        {
+          "id": "bd-9f82f307-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-9f82f307-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-9f82f307-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-9f82f307-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-f87fb735",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "【フラットガシャポン】モンチッチ デザインタオル",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262134_1.jpg",
+      "items": [
+        {
+          "id": "bd-f87fb735-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-f87fb735-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-f87fb735-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-f87fb735-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-b5f1839a",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "森永乳業アイス めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_1.jpg",
+      "items": [
+        {
+          "id": "bd-b5f1839a-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-b5f1839a-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-b5f1839a-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-b5f1839a-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-ab9ca82e",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "【フラットガシャポン】銀魂 ステッカーコレクション 2 ～ステッカーなんて集めれば集めるだけいい～",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262133_1.jpg",
+      "items": [
+        {
+          "id": "bd-ab9ca82e-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-ab9ca82e-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-ab9ca82e-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-ab9ca82e-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-a50d8ea5",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "豆ガシャ本 「週刊少年ジャンプ ジャンプコミックスコレクション」06",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262006_1.jpg",
+      "items": [
+        {
+          "id": "bd-a50d8ea5-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-a50d8ea5-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-a50d8ea5-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-a50d8ea5-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-680de8aa",
+      "seriesId": "gundam",
+      "seriesName": "ガンダム",
+      "title": "機動戦士ガンダム MSメカニカルバスト10 デスティニーガンダム",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262005_1.jpg",
+      "items": [
+        {
+          "id": "bd-680de8aa-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-680de8aa-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-680de8aa-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-680de8aa-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-8f9dd8e0",
+      "seriesId": "anpanman",
+      "seriesName": "アンパンマン",
+      "title": "それいけ！アンパンマン アンパンマン DE おみせやさん☆5",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262149_1.jpg",
+      "items": [
+        {
+          "id": "bd-8f9dd8e0-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-8f9dd8e0-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-8f9dd8e0-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-8f9dd8e0-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-18b31853",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "Polly Pocket™ ミニチュアチャーム3",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262108_1.jpg",
+      "items": [
+        {
+          "id": "bd-18b31853-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-18b31853-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-18b31853-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-18b31853-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-63c54c24",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "初音ミク のっかるんです♪フィギュア",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262103_1.jpg",
+      "items": [
+        {
+          "id": "bd-63c54c24-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-63c54c24-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-63c54c24-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-63c54c24-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-a912917c",
+      "seriesId": "anpanman",
+      "seriesName": "アンパンマン",
+      "title": "それいけ！アンパンマン ブロックラボスイング16",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262101_1.jpg",
+      "items": [
+        {
+          "id": "bd-a912917c-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-a912917c-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-a912917c-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-a912917c-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-9f4c454d",
+      "seriesId": "mofusand",
+      "seriesName": "mofusand",
+      "title": "【フラットガシャポン】mofusand ミニおりたたみコンテナ",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262139_1.jpg",
+      "items": [
+        {
+          "id": "bd-9f4c454d-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-9f4c454d-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-9f4c454d-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-9f4c454d-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-baed86cc",
+      "seriesId": "onepiece",
+      "seriesName": "ワンピース",
+      "title": "ONE PIECE 海のごちそうレストラン ダブルアクリルチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262021_1.jpg",
+      "items": [
+        {
+          "id": "bd-baed86cc-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-baed86cc-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-baed86cc-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-baed86cc-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-5131c103",
+      "seriesId": "precure",
+      "seriesName": "プリキュア",
+      "title": "プリキュアオールスターズ なりきりプリキュアDX3～ファイトコレクション～",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262074_1.jpg",
+      "items": [
+        {
+          "id": "bd-5131c103-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-5131c103-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-5131c103-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-5131c103-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-7144beb9",
+      "seriesId": "sanrio",
+      "seriesName": "サンリオ",
+      "title": "サンリオキャラクターズ ミニチュアキャンディチャーム",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262072_1.jpg",
+      "items": [
+        {
+          "id": "bd-7144beb9-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-7144beb9-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-7144beb9-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-7144beb9-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-33318160",
+      "seriesId": "sanrio",
+      "seriesName": "サンリオ",
+      "title": "サンリオキャラクターズ ～なりきりだるまさん～ めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262071_1.jpg",
+      "items": [
+        {
+          "id": "bd-33318160-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-33318160-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-33318160-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-33318160-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-4e27de9d",
+      "seriesId": "tamagotchi",
+      "seriesName": "たまごっち",
+      "title": "たまごっち ブリスターパッケージコレクション2",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262066_1.jpg",
+      "items": [
+        {
+          "id": "bd-4e27de9d-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-4e27de9d-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-4e27de9d-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-4e27de9d-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-8cb996ff",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "LOTTEチョコレート めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 300,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262057_1.jpg",
+      "items": [
+        {
+          "id": "bd-8cb996ff-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-8cb996ff-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-8cb996ff-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-8cb996ff-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-73951970",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "家庭教師ヒットマンREBORN! Ringcolle! DX ニューボンゴレリング",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262113_1.jpg",
+      "items": [
+        {
+          "id": "bd-73951970-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-73951970-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-73951970-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-73951970-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
     }
   ],
-  "lastChecked": "2026-11-30"
+  "lastChecked": "2026-12-07"
 }
