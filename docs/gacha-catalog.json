@@ -1,6 +1,6 @@
 {
-  "version": 16,
-  "updatedAt": "2026-12-07",
+  "version": 17,
+  "updatedAt": "2026-12-14",
   "series": [
     {
       "id": "pokemon",
@@ -54851,7 +54851,171 @@
           "charColor": "#22c55e"
         }
       ]
+    },
+    {
+      "id": "bd-d3341d60",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "黒子のバスケ ねむらせ隊",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262799_1.jpg",
+      "items": [
+        {
+          "id": "bd-d3341d60-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-d3341d60-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-d3341d60-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-d3341d60-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-af0d315c",
+      "seriesId": "gundam",
+      "seriesName": "ガンダム",
+      "title": "【バンダイナムコアミューズメント限定】機動戦士ガンダム MSメカニカルバスト ストライクフリーダムガンダム SPECIAL",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_1.jpg",
+      "items": [
+        {
+          "id": "bd-af0d315c-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-af0d315c-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-af0d315c-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-af0d315c-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-ef66ad87",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "プロ野球スピリッツA 調子くん ならぶんです。セントラル・リーグ（ビジターVer.）",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262354_1.jpg",
+      "items": [
+        {
+          "id": "bd-ef66ad87-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-ef66ad87-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-ef66ad87-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-ef66ad87-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-7714dbac",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "ペコちゃん お菓子のぬいぐるみクリップ",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262044_1.jpg",
+      "items": [
+        {
+          "id": "bd-7714dbac-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-7714dbac-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-7714dbac-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-7714dbac-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
     }
   ],
-  "lastChecked": "2026-12-07"
+  "lastChecked": "2026-12-14"
 }
