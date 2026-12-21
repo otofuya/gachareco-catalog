@@ -1,6 +1,6 @@
 {
-  "version": 17,
-  "updatedAt": "2026-12-14",
+  "version": 18,
+  "updatedAt": "2026-12-21",
   "series": [
     {
       "id": "pokemon",
@@ -55015,7 +55015,212 @@
           "charColor": "#22c55e"
         }
       ]
+    },
+    {
+      "id": "bd-e11c1581",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "黒子のバスケ ねむらせ隊2",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263403_1.jpg",
+      "items": [
+        {
+          "id": "bd-e11c1581-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-e11c1581-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-e11c1581-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-e11c1581-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-3c5066d6",
+      "seriesId": "chiikawa",
+      "seriesName": "ちいかわ",
+      "title": "ちいかわ マカロンミラーチャーム",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262124_1.jpg",
+      "items": [
+        {
+          "id": "bd-3c5066d6-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-3c5066d6-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-3c5066d6-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-3c5066d6-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-112fb6c9",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "GUNDAM × hololive production カプセルラバーマスコット2",
+      "maker": "バンダイ",
+      "price": 500,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262023_1.jpg",
+      "items": [
+        {
+          "id": "bd-112fb6c9-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-112fb6c9-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-112fb6c9-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-112fb6c9-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-902e1a99",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "ReGLOSS おなまえぷっくりラバーマスコット",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_1.jpg",
+      "items": [
+        {
+          "id": "bd-902e1a99-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-902e1a99-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-902e1a99-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-902e1a99-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
+    },
+    {
+      "id": "bd-621be0c8",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "【フラットガシャポン】BT21 クリアラバーコースター",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262135_1.jpg",
+      "items": [
+        {
+          "id": "bd-621be0c8-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-621be0c8-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-621be0c8-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-621be0c8-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
     }
   ],
-  "lastChecked": "2026-12-14"
+  "lastChecked": "2026-12-21"
 }
