@@ -1,6 +1,6 @@
 {
-  "version": 18,
-  "updatedAt": "2026-12-21",
+  "version": 19,
+  "updatedAt": "2026-12-28",
   "series": [
     {
       "id": "pokemon",
@@ -55220,7 +55220,48 @@
           "charColor": "#22c55e"
         }
       ]
+    },
+    {
+      "id": "bd-b2af2552",
+      "seriesId": "other",
+      "seriesName": "その他",
+      "title": "パラッパラッパー めじるしアクセサリー",
+      "maker": "バンダイ",
+      "price": 400,
+      "category": "gashapon",
+      "release": "2026.12",
+      "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000264111_1.jpg",
+      "items": [
+        {
+          "id": "bd-b2af2552-0",
+          "name": "アイテム1",
+          "topColor": "#ef4444",
+          "bottomColor": "#fca5a5",
+          "charColor": "#ef4444"
+        },
+        {
+          "id": "bd-b2af2552-1",
+          "name": "アイテム2",
+          "topColor": "#f97316",
+          "bottomColor": "#fdba74",
+          "charColor": "#f97316"
+        },
+        {
+          "id": "bd-b2af2552-2",
+          "name": "アイテム3",
+          "topColor": "#eab308",
+          "bottomColor": "#fde047",
+          "charColor": "#eab308"
+        },
+        {
+          "id": "bd-b2af2552-3",
+          "name": "アイテム4",
+          "topColor": "#22c55e",
+          "bottomColor": "#86efac",
+          "charColor": "#22c55e"
+        }
+      ]
     }
   ],
-  "lastChecked": "2026-12-21"
+  "lastChecked": "2026-12-28"
 }
